@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "featured": true,
+    "title": "When you visit the Eternal Dubai City",
+    "description": "Dubai, a dazzling city of contrasts, can be overwhelming for any visitor. This tour blends modern marvels with timeless traditions.",
+    "location": "New York City, USA",
+    "people": 12,
+    "duration": "7 Days",
+    "price": 420,
+    "buttonText": "View Details",
+    "buttonColor": "bg-purple-600 hover:bg-purple-700 text-white",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+    "availability": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "nextDepartures": [
+      { "date": "November 9, 2025", "status": "Available" },
+      { "date": "November 10, 2025", "status": "Available" },
+      { "date": "November 11, 2025", "status": "Available" }
+    ]
+  },
+  {
+    "id": 2,
+    "featured": false,
+    "title": "Discover the Wonders of Bali Island",
+    "description": "Immerse yourself in the beauty of Bali. Explore temples, rice terraces, and pristine beaches while enjoying local cuisine.",
+    "location": "Denpasar, Indonesia",
+    "people": 10,
+    "duration": "5 Days",
+    "price": 380,
+    "buttonText": "View Details",
+    "buttonColor": "bg-green-600 hover:bg-green-700 text-white",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "availability": ["Feb", "Mar", "Apr", "May", "Aug", "Sep", "Dec"],
+    "nextDepartures": [
+      { "date": "December 1, 2025", "status": "Available" },
+      { "date": "December 3, 2025", "status": "Available" }
+    ]
+  },
+  {
+    "id": 3,
+    "featured": true,
+    "title": "Romantic Paris Getaway",
+    "description": "Experience the charm of Paris with a perfect blend of art, history, and romance. Visit the Eiffel Tower and taste world-class cuisine.",
+    "location": "Paris, France",
+    "people": 8,
+    "duration": "6 Days",
+    "price": 520,
+    "buttonText": "View Details",
+    "buttonColor": "bg-pink-600 hover:bg-pink-700 text-white",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+    "availability": ["Mar", "Apr", "May", "Sep", "Oct"],
+    "nextDepartures": [
+      { "date": "November 20, 2025", "status": "Available" },
+      { "date": "November 23, 2025", "status": "Available" }
+    ]
+  },
+  {
+    "id": 4,
+    "featured": false,
+    "title": "Explore the Magical Swiss Alps",
+    "description": "Take a breathtaking journey through the snowy peaks of Switzerland. Enjoy scenic train rides, mountain villages, and winter sports.",
+    "location": "Zurich, Switzerland",
+    "people": 14,
+    "duration": "9 Days",
+    "price": 680,
+    "buttonText": "View Details",
+    "buttonColor": "bg-blue-600 hover:bg-blue-700 text-white",
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    "availability": ["Jan", "Feb", "Nov", "Dec"],
+    "nextDepartures": [
+      { "date": "November 25, 2025", "status": "Available" },
+      { "date": "December 5, 2025", "status": "Available" }
+    ]
+  },
+  {
+    "id": 5,
+    "featured": false,
+    "title": "Adventure Through the Sahara Desert",
+    "description": "Ride camels across golden dunes, sleep under the stars, and experience traditional Berber culture in the heart of the Sahara.",
+    "location": "Marrakesh, Morocco",
+    "people": 15,
+    "duration": "8 Days",
+    "price": 490,
+    "buttonText": "View Details",
+    "buttonColor": "bg-yellow-500 hover:bg-yellow-600 text-white",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/dubai-city-01-1024x510.jpg",
+    "availability": ["Feb", "Mar", "Apr", "Oct", "Nov"],
+    "nextDepartures": [
+      { "date": "November 15, 2025", "status": "Available" },
+      { "date": "November 20, 2025", "status": "Available" }
+    ]
+  },
+  {
+    "id": 6,
+    "featured": true,
+    "title": "Tokyo Culture & Food Experience",
+    "description": "Dive into Japan’s vibrant capital. Visit shrines, explore anime culture, and indulge in sushi and ramen delights.",
+    "location": "Tokyo, Japan",
+    "people": 10,
+    "duration": "6 Days",
+    "price": 560,
+    "buttonText": "View Details",
+    "buttonColor": "bg-red-600 hover:bg-red-700 text-white",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/american-parks.jpg",
+    "availability": ["Mar", "Apr", "May", "Sep", "Oct", "Nov"],
+    "nextDepartures": [
+      { "date": "November 18, 2025", "status": "Available" },
+      { "date": "November 22, 2025", "status": "Available" }
+    ]
+  },
+  {
+    "id": 7,
+    "featured": false,
+    "title": "Safari Adventure in Kenya",
+    "description": "Witness the majesty of African wildlife. Lions, elephants, and zebras await you on this unforgettable safari journey.",
+    "location": "Nairobi, Kenya",
+    "people": 16,
+    "duration": "10 Days",
+    "price": 710,
+    "buttonText": "View Details",
+    "buttonColor": "bg-orange-600 hover:bg-orange-700 text-white",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/vatican-museum-01.jpg",
+    "availability": ["Jan", "Feb", "Jul", "Aug", "Nov", "Dec"],
+    "nextDepartures": [
+      { "date": "November 25, 2025", "status": "Available" },
+      { "date": "December 1, 2025", "status": "Available" }
+    ]
+  },
+  {
+    "id": 8,
+    "featured": false,
+    "title": "Two Hour Walking Tour Of Manhattan",
+    "description": "Explore Manhattan’s hidden gems, iconic landmarks, and local stories with an expert guide on foot.",
+    "location": "Veins City, Italy",
+    "people": 10,
+    "duration": "7 Days",
+    "price": 320,
+    "buttonText": "View Details",
+    "buttonColor": "bg-purple-600 hover:bg-purple-700 text-white",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
+    "availability": ["Feb", "Mar", "Apr", "May", "Jun", "Nov"],
+    "nextDepartures": [
+      { "date": "November 27, 2025", "status": "Available" },
+      { "date": "November 30, 2025", "status": "Available" }
+    ]
+  }
+]

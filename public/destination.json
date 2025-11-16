@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Eternal Dubai City",
+    "location": "Dubai, UAE",
+    "buttonText": "View More",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/h4-destination-01.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Majestic Paris",
+    "location": "Paris, France",
+    "buttonText": "Book Now",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/h4-destination-02.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Serene Bali Escape",
+    "location": "Bali, Indonesia",
+    "buttonText": "View Details",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/h3-destination-01.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Wild Safari Adventure",
+    "location": "Kenya, Africa",
+    "buttonText": "Join Now",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/h1-destination-02.jpg"
+  },
+  {
+    "id": 5,
+    "title": "New York City Lights",
+    "location": "New York City, USA",
+    "buttonText": "Learn More",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/win-cities-01.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Mystical Machu Picchu",
+    "location": "Cusco, Peru",
+    "buttonText": "Explore",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/08/modern-stefano.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Sunny Santorini",
+    "location": "Santorini, Greece",
+    "buttonText": "See More",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/09/blog-image-10.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Tokyo Fusion",
+    "location": "Tokyo, Japan",
+    "buttonText": "Discover",
+    "image": "https://wp.favdevs.net/tourex/wp-content/uploads/2025/09/blog-image-08.jpg"
+  }
+]
